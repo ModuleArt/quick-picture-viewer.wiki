@@ -1,4 +1,4 @@
-If you want to help translate the application into your language or fix something in the current translation, then follow these instructions.
+If you would like to help us to translate the Quick Picture Viewer into your language or fix something in the current translation, then follow these instructions.
 
 ### How to add new translation:
 1) Fork the <a href="https://github.com/ModuleArt/quick-picture-viewer">repository</a>;
