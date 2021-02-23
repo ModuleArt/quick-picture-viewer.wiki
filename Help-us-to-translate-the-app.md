@@ -2,8 +2,9 @@ If you would like to help us to translate the Quick Picture Viewer into your lan
 
 ### How to add new translation:
 1) Fork the <a href="https://github.com/ModuleArt/quick-picture-viewer">repository</a>;
-2) Clone <a href="https://github.com/ModuleArt/quick-picture-viewer/blob/master/quick-picture-viewer/languages/lang_en.resx">this file</a>, rename the cloned file to `lang_`<a href="https://www.sitepoint.com/iso-2-letter-language-codes/">[TWO_LETTER_CODE_OF_YOUR_LANGUAGE]</a>`.resx`, and translate it;
-3) Make a pull request with this new file.
+2) Duplicate <a href="https://github.com/ModuleArt/quick-picture-viewer/blob/master/quick-picture-viewer/languages/lang_en.resx">this file</a>;
+3) Rename the cloned file to `lang_`<a href="https://www.sitepoint.com/iso-2-letter-language-codes/">[TWO_LETTER_CODE_OF_YOUR_LANGUAGE]</a>`.resx`, and translate it;
+4) Make a pull request with this new file.
 
 ### How to edit existing translation:
 1) Fork the <a href="https://github.com/ModuleArt/quick-picture-viewer">repository</a>;
