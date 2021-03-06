@@ -1,0 +1,1 @@
+The application does not collect any personal information, doesn't store logs or statistics. This is a simple app that gets the job done.
