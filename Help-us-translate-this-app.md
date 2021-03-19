@@ -1,5 +1,11 @@
 If you would like to help us translate the Quick Picture Viewer into your language or fix something in the current translation, then follow these instructions.
 
+# Using Crowdin:
+
+<a href="https://crowdin.com/project/quick-picture-viewer">Quick Picture Viewer translations in Crowdin</a>
+
+# Using GitHub:
+
 ### How to add a new translation:
 1) Fork the <a href="https://github.com/ModuleArt/quick-picture-viewer">repository</a>;
 2) Duplicate <a href="https://github.com/ModuleArt/quick-picture-viewer/blob/master/quick-picture-viewer/languages/lang_en.resx">this file</a>;
